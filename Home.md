@@ -1,4 +1,4 @@
-#__Laboratorio # 3 ‐ Redes y comunicación de datos__
+# __Laboratorio # 3 ‐ Redes y comunicación de datos__
 
 ## Subneteo, Configuración y simulación de LAN basada en IPv4
 
