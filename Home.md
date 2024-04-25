@@ -19,8 +19,7 @@
 Para  el  desarrollo  de  esta  práctica se debe emplear  el  cableado  estructurado  de  la  Sala  de  Redes  (LAB#2). Se  requiere configurar e implementar la topología de red propuesta y la topología debe estar en capacidad de satisfacer ciertos requerimientos mínimos.
 
 ### Referencias
-> 
-[1] ref 1  
+> [1] ref 1  
 [2] ref 2  
 [3] ref 3
 
