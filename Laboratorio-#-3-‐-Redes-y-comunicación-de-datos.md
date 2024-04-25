@@ -7,3 +7,11 @@
 4. Configurar el servicio de espacio de nombres de dominio basado en DNS.
 5. Simular y analizar el flujo de datos de los diferentes servicios a través de la red en Packet Tracer.
 6. Sustentar los resultados obtenidos en el proyecto y presentar la documentación y video explicativo de la solución.
+
+### Materiales y equipos rqueridos
+1. PC.
+2. Cableado estructurado Sala de redes.
+3. Cisco Packet Tracer.
+
+### Procedimientos y análisis
+Para  el  desarrollo  de  esta  práctica se debe emplear  el  cableado  estructurado  de  la  Sala  de  Redes  (LAB#2). Se  requiere configurar e implementar la topología de red propuesta y la topología debe estar en capacidad de satisfacer ciertos requerimientos mínimos.
