@@ -1,0 +1,1 @@
+Red “Campus”: 129.11+X.0.0/16. Considere la información de red de la Tabla 1, donde las VLANs35,  20  y  50  requieren 1024clientes  cada  una,  mientras  que  las  VLAN  99  y  55,  requieren  254 clientes cada una.b.WAN (enlace serial, conexión puntoa punto): 11.131.2+X.0/24.c.LAN de Servidores: 209.174.51+X.0/24. Considere que la LAN requiere 30clientes.
