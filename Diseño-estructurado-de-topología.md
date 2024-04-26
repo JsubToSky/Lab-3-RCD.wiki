@@ -1,4 +1,4 @@
-Los Requistos que debe cumplir la topología que se muestra en la Figura [1] son los siguientes:
+Los Requistos que debe cumplir la topología que se muestra en la Figura [1](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7) son los siguientes:
 
 1. Comunicación entre los usuarios de la misma VLAN y entre diferentes VLANs en la red Campus.
 3. Soportar el protocolo PVRST(Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
