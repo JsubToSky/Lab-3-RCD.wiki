@@ -6,12 +6,23 @@ Los Requistos que debe cumplir la topología que se muestra en la Figura [1] son
 5. Las direcciones IP de las interfaces de red de los nodos terminales deben ser configuradas con el protocolo DHCP,  exceptuando  los servidores.
 6. La Red Campus debe pertenecer a la red 129.14.0.0/16. 
 7. Las VLANs 35, 20 y 50 requieren 1024 clientes cada  una, mientras que las VLAN 99 y 55, requieren 254 clientes cada una.
-7. Red WAN (enlace serial, conexión punto a punto): 11.131.5.0/24.
-8. LAN de Servidores: 209.174.54.0/24 (Considere que la LAN requiere 30 clientes).
-9. Todos los usuarios de la red Campus deben tener acceso a la página web `www.dan.net` alojada  en  el Servidor  Web.  Las  conexiones  HTTP  se  deben  realizar  desde  el  puerto 80  y  el  nombre  de  dominio  será gestionado por el servidor DNS.
+8. Red WAN (enlace serial, conexión punto a punto): 11.131.5.0/24.
+9. LAN de Servidores: 209.174.54.0/24 (Considere que la LAN requiere 30 clientes).
+10. Todos los usuarios de la red Campus deben tener acceso a la página web `www.dan.net` alojada  en  el Servidor  Web.  Las  conexiones  HTTP  se  deben  realizar  desde  el  puerto 80  y  el  nombre  de  dominio  será gestionado por el servidor DNS.
 
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7)  
 Figura 1. Topología propuesta para el laboratorio
+
+  
+La asignación de las VLANs en la red del campus se debe realizar como se muestra en la siguiente tabla  
+
+|Puertos    |Asignación|Número de usuarios|Nodos Terminales|
+|-----------|--------|------------|-----------|
+|Fa 0/2-6, Gig 0/1-2| VLAN 99: Nativa |254|PC4, PC8, PC12|
+|Fa 0/7-10|VLAN 35: Biblioteca|1024|PC3, PC7, PC11|
+|Fa 0/11-15|VLAN 20: Estudiantes|1024|PC3, PC7, PC11, wireless_hos_estudiante, smartphone_estudiante, Table_estudiante|
+|Fa 0/16-20|VLAN 40: Profesores|1024|PC2, PC6, PC10, wireless_host_profesor|
+|Fa 0/21-24|VLAN 55: Servicio técnico|254|PC1, PC5, PC9, wireless_host_tecnico, servidor_DHCP|
 
 Para  las  redes  y  enlaces  WAN,  se  debe formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
