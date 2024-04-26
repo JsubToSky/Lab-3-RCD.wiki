@@ -12,7 +12,8 @@ Los Requistos que debe cumplir la topología que se muestra en la Figura [[1]](h
 
 > **Figura 1.** Topología propuesta para el laboratorio 
 
-![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7)  
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/8ce90768-6c45-4b97-80cb-addbe47a1e76)
+ 
   
 La asignación de las VLANs en la red del campus se debe realizar como se muestra en la siguiente tabla  
 
