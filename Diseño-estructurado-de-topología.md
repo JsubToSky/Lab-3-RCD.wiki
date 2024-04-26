@@ -1,19 +1,20 @@
-Los Requistos que debe cumplir la topología que se muestra en la Figura [1]
+Los Requistos que debe cumplir la topología que se muestra en la Figura [1] son los siguientes:
 
-1. Comunicación entre los usuarios de la misma VLAN en la red “Campus”.
-2. Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
+1. Comunicación entre los usuarios de la misma VLAN y entre diferentes VLANs en la red Campus.
 3. Soportar el protocolo PVRST(Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
 4. Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 5. Las direcciones IP de las interfaces de red de los nodos terminales deben ser configuradas con el protocolo DHCP,  exceptuando  los servidores.
 6. La Red Campus debe pertenecer a la red 129.14.0.0/16. 
 7. Las VLANs 35, 20 y 50 requieren 1024 clientes cada  una, mientras que las VLAN 99 y 55, requieren 254 clientes cada una.
 7. Red WAN (enlace serial, conexión punto a punto): 11.131.5.0/24.
-8. LAN de Servidores: 209.174.54.0/24. Considere que la LAN requiere 30clientes.
+8. LAN de Servidores: 209.174.54.0/24 (Considere que la LAN requiere 30 clientes).
+9. Todos los usuarios de la red Campus deben tener acceso a la página web `www.dan.net` alojada  en  el Servidor  Web.  Las  conexiones  HTTP  se  deben  realizar  desde  el  puerto 80  y  el  nombre  de  dominio  será gestionado por el servidor DNS.
 
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7)  
 Figura 1. Topología propuesta para el laboratorio
 
 Para  las  redes  y  enlaces  WAN,  se  debe formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
+
 |Dispositivo|Interfaz|Dirección IP|Subnet Mask|Default Gateway|
 |-----------|--------|------------|-----------|---------------|
 |PC1        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
