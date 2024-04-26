@@ -18,6 +18,9 @@ En este laboratorio se busca desarrollar el diseño estructurado para permitir l
 ### Procedimientos y análisis
 Se realizará la descripción paso a paso de la configuración de las redes LAN y WAN, además de un análisis del flujo de información dentro de la red.
 
+### Video explicativo
+En el siguiente [link](https://www.youtube.com/) se encuentra un video resumen del laboratorio 3.
+
 ### Referencias
 > [1] ref 1  
 [2] ref 2  
