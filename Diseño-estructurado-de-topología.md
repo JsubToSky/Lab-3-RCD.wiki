@@ -1,4 +1,4 @@
-Los Requistos que debe cumplir la topología que se muestra en la Figura [[1]](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7) son los siguientes:
+Los Requistos que debe cumplir la topología que se muestra en la Figura [1] ajustada de su versión en el siguiente [link](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7), las condiciones fueron las siguientes:
 
 1. Comunicación entre los usuarios de la misma VLAN y entre diferentes VLANs en la red Campus.
 3. Soportar el protocolo PVRST(Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
@@ -12,7 +12,7 @@ Los Requistos que debe cumplir la topología que se muestra en la Figura [[1]](h
 
 > **Figura 1.** Topología propuesta para el laboratorio 
 
-![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/8ce90768-6c45-4b97-80cb-addbe47a1e76)
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/378aa9da-600d-485c-b5d6-9ac6d154d467)
  
   
 La asignación de las VLANs en la red del campus se debe realizar como se muestra en la siguiente tabla  
