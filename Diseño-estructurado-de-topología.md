@@ -52,9 +52,13 @@ Para los dispositivos intermedios y de red se muestra la siguiente tabla de dire
 
 Proceso para Subneteo
 
-129.14.0.0./16
-10000001.00001110.00000000.00000000
-11111111.11111111.11100000.00000000
+Red campus 129.14.0.0./16
+
+Red campus binario: 10000001.00001110.00000000.00000000
+Subnet para 1024 hosts: 11111111.11111111.11100000.00000000
+Subnet para 254 hosts: 11111111.11111111.11111111.00000000
+
+
 255.255.248.0
 |Red                      |Subnet       |Rango hosts                |  Broadcast  |
 |-------------------------|-------------|---------------------------|-------------|
