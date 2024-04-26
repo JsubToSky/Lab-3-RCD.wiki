@@ -52,11 +52,9 @@ Para los dispositivos intermedios y de red se muestra la siguiente tabla de dire
 
 Proceso para Subneteo
 
-Red campus 129.14.0.0./16
-
-(1024)dec = 10000000000 (11 bits)
-(254)dec = 11111110 (8 bits)
-
+Red campus 129.14.0.0./16  
+(1024)dec = 10000000000 (11 bits)  
+(254)dec = 11111110 (8 bits)  
 Red campus binario: 10000001.00001110.00000000.00000000  
 Subnet para 2048 hosts: 11111111.11111111.11111000.00000000  
 Subnet para 254 hosts: 11111111.11111111.11111111.00000000
