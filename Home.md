@@ -1,5 +1,5 @@
 # __Laboratorio # 3 ‐ Subneteo, Configuración y simulación basada en IPv4__
-***
+
 ### Contexto
 En este laboratorio se busca desarrollar el diseño estructurado para permitir la creación de una red de área local y amplia, implementando servicios de DHCP, DNS, HTTP y HTPPS. La red de una aula de un campus se conectara a su proveedor de Internet, el cuál provee acceso al internet, en donde se podrá acceder a servicios de una página web. Se hará uso de del cableado estructurado realizo en previos laboratorios para organizar la red del campus de la sala de redes.
 ### Objetivos
