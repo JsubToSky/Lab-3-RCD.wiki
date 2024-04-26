@@ -1,4 +1,4 @@
-Los Requistos que debe cumplir la topología que se muestra en la Figura [1] ajustada de su versión en el siguiente [link](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7), las condiciones fueron las siguientes:
+La topología a utilizar se muestra en la Figura [1], ajustada de la versión [original](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7),  y sus requisitos son los siguientes:
 
 1. Comunicación entre los usuarios de la misma VLAN y entre diferentes VLANs en la red Campus.
 3. Soportar el protocolo PVRST(Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
@@ -19,13 +19,13 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 
 |Puertos            |Asignación               |Número de usuarios|Nodos Terminales                                                                |
 |-------------------|-------------------------|------------------|--------------------------------------------------------------------------------|
-|Fa 0/2-6, Gig 0/1-2|VLAN 99: Nativa          |254               |PC4, PC8, PC12                                                                  |
-|Fa 0/7-10          |VLAN 35: Biblioteca      |1024              |PC3, PC7, PC11                                                                  |
-|Fa 0/11-15         |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, wireless_hos_estudiante, smartphone_estudiante, Table_estudiante|
-|Fa 0/16-20         |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, wireless_host_profesor                                          |
-|Fa 0/21-24         |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, wireless_host_tecnico, servidor_DHCP                             |
+|Fa 0/2-6, Gig 0/1-2|VLAN 99: Nativa          |254               |NA                                                                              |
+|Fa 0/7-10          |VLAN 35: Biblioteca      |1024              |PC4, PC8, PC12                                                                  |
+|Fa 0/11-15         |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, Host_estudiante, Smartphone_estudiante, Table_estudiante        |
+|Fa 0/16-20         |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
+|Fa 0/21-24         |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
 
-Para  las  redes  LAN y  enlaces  WAN,  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
+Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
 |Dispositivo           |Interfaz    |Dirección IP|Subnet Mask    |Default Gateway|
 |----------------------|------------|------------|---------------|-----------|
@@ -36,13 +36,15 @@ Para  las  redes  LAN y  enlaces  WAN,  se formuló  y  desarrolló  un  esquema
 |Tablet_estudiante     |Wireless NIC|DHCP        |DHCP           |DHCP       |
 |Smarthphone_estudiante|Wireless NIC|DHCP        |DHCP           |DHCP       |
 
+Para los dispositivos intermedios y de red se muestra la siguiente tabla de direccionamiento
+
 |Dispositivo|Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
 |-----------|--------|------------|---------------|-----------|
-|SW1        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW2        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW3        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW4        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|R1_Campus  | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|ISP        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW_Servers | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW1        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW2        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW3        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW4        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW_Servers | VLAN 1 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|R1_Campus  | VLAN 99|192.168.1.1 |255.255.255.255|NA         |
+|ISP        | VLAN 1 |192.168.1.1 |255.255.255.255|NA         |
 
