@@ -26,14 +26,14 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 
 Para  las  redes  LAN y  enlaces  WAN,  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
-|Dispositivo           |Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
-|----------------------|--------|------------|---------------|-----------|
-|Todos los PCs         | Fa 0/0 |DHCP        |255.255.255.255|192.168.1.1|
-|Host_profesor         | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|Host_tecnico          | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|Host_estudiante       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|Tablet_estudiante     | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|Smarthphone_estudiante| Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Dispositivo           |Interfaz |Dirección IP|Subnet Mask    |Default Gateway|
+|----------------------|---------|------------|---------------|-----------|
+|Todos los PCs         |Fa 0/7-24|DHCP        |DHCP           |DHCP       |
+|Host_profesor         |Wireless |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Host_tecnico          |Wireless |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Host_estudiante       |Wireless |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Tablet_estudiante     |Wireless |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Smarthphone_estudiante|Wireless |192.168.1.1 |255.255.255.255|192.168.1.1|
 
 |Dispositivo|Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
 |-----------|--------|------------|---------------|-----------|
