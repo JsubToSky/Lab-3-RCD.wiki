@@ -10,41 +10,38 @@ Los Requistos que debe cumplir la topología que se muestra en la Figura [[1]](h
 9. LAN de Servidores: 209.174.54.0/24 (Considere que la LAN requiere 30 clientes).
 10. Todos los usuarios de la red Campus deben tener acceso a la página web `www.dan.net` alojada  en  el Servidor  Web.  Las  conexiones  HTTP  se  deben  realizar  desde  el  puerto 80  y  el  nombre  de  dominio  será gestionado por el servidor DNS.
 
-> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7)  
-Figura 1. Topología propuesta para el laboratorio
+> **Figura 1.** Topología propuesta para el laboratorio 
 
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7)  
   
 La asignación de las VLANs en la red del campus se debe realizar como se muestra en la siguiente tabla  
 
-|Puertos    |Asignación|Número de usuarios|Nodos Terminales|
-|-----------|--------|------------|-----------|
-|Fa 0/2-6, Gig 0/1-2| VLAN 99: Nativa |254|PC4, PC8, PC12|
-|Fa 0/7-10|VLAN 35: Biblioteca|1024|PC3, PC7, PC11|
-|Fa 0/11-15|VLAN 20: Estudiantes|1024|PC3, PC7, PC11, wireless_hos_estudiante, smartphone_estudiante, Table_estudiante|
-|Fa 0/16-20|VLAN 40: Profesores|1024|PC2, PC6, PC10, wireless_host_profesor|
-|Fa 0/21-24|VLAN 55: Servicio técnico|254|PC1, PC5, PC9, wireless_host_tecnico, servidor_DHCP|
+|Puertos            |Asignación               |Número de usuarios|Nodos Terminales                                                                |
+|-------------------|-------------------------|------------------|--------------------------------------------------------------------------------|
+|Fa 0/2-6, Gig 0/1-2|VLAN 99: Nativa          |254               |PC4, PC8, PC12                                                                  |
+|Fa 0/7-10          |VLAN 35: Biblioteca      |1024              |PC3, PC7, PC11                                                                  |
+|Fa 0/11-15         |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, wireless_hos_estudiante, smartphone_estudiante, Table_estudiante|
+|Fa 0/16-20         |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, wireless_host_profesor                                          |
+|Fa 0/21-24         |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, wireless_host_tecnico, servidor_DHCP                             |
 
-Para  las  redes  y  enlaces  WAN,  se  debe formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
+Para  las  redes  LAN y  enlaces  WAN,  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
-|Dispositivo|Interfaz|Dirección IP|Subnet Mask|Default Gateway|
-|-----------|--------|------------|-----------|---------------|
-|PC1        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC2        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC3        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC4        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC5        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC6        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC7        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC8        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC9        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC10       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC11       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|PC12       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Dispositivo           |Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
+|----------------------|--------|------------|---------------|-----------|
+|Todos los PCs         | Fa 0/0 |DHCP        |255.255.255.255|192.168.1.1|
+|Host_profesor         | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Host_tecnico          | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Host_estudiante       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Tablet_estudiante     | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|Smarthphone_estudiante| Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+
+|Dispositivo|Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
+|-----------|--------|------------|---------------|-----------|
 |SW1        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 |SW2        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 |SW3        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 |SW4        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 |R1_Campus  | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 |ISP        | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW_S       | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
+|SW_Servers | Fa 0/0 |192.168.1.1 |255.255.255.255|192.168.1.1|
 
