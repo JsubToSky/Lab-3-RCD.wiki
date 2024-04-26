@@ -28,13 +28,15 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
 |Dispositivo           |Interfaz    |Dirección IP|Subnet Mask    |Default Gateway|
-|----------------------|------------|------------|---------------|-----------|
-|Todos los PCs         |NIC         |DHCP        |DHCP           |DHCP       |
-|Host_profesor         |Wireless NIC|DHCP        |DHCP           |DHCP       |
-|Host_tecnico          |Wireless NIC|DHCP        |DHCP           |DHCP       |
-|Host_estudiante       |Wireless NIC|DHCP        |DHCP           |DHCP       |
-|Tablet_estudiante     |Wireless NIC|DHCP        |DHCP           |DHCP       |
-|Smarthphone_estudiante|Wireless NIC|DHCP        |DHCP           |DHCP       |
+|----------------------|------------|------------|---------------|------------|
+|Todos los PCs         |NIC         |DHCP        |DHCP           |DHCP        |
+|Host_profesor         |Wireless NIC|DHCP        |DHCP           |DHCP        |
+|Host_tecnico          |Wireless NIC|DHCP        |DHCP           |DHCP        |
+|Host_estudiante       |Wireless NIC|DHCP        |DHCP           |DHCP        |
+|Tablet_estudiante     |Wireless NIC|DHCP        |DHCP           |DHCP        |
+|Smarthphone_estudiante|Wireless NIC|DHCP        |DHCP           |DHCP        |
+|Servidor_DNS          |NIC         |209.174.54.2|255.255.255.0  |209.174.54.1|
+|Servidor_Web          |NIC         |209.174.54.3|255.255.255.0  |209.174.54.1|
 
 Para los dispositivos intermedios y de red se muestra la siguiente tabla de direccionamiento
 
