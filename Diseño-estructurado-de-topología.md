@@ -41,7 +41,7 @@ Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema 
 Para los dispositivos intermedios y de red se muestra la siguiente tabla de direccionamiento
 
 |Dispositivo|Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
-|-----------|--------|------------|---------------|-----------|
+|-----------|--------|------------|---------------|---------------|
 |SW1        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
 |SW2        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
 |SW3        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
