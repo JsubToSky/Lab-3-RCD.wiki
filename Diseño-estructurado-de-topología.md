@@ -19,13 +19,13 @@ La topología a utilizar se muestra en la Figura [1], ajustada de la versión [o
   
 La asignación de las VLANs en la red del campus se debe realizar como se muestra en la siguiente tabla  
 
-|Puertos            |Asignación               |Número de usuarios|Nodos Terminales                                                                |
-|-------------------|-------------------------|------------------|--------------------------------------------------------------------------------|
-|Fa 0/2-6, Gig 0/1-2|VLAN 99: Nativa          |254               |NA                                                                              |
-|Fa 0/7-10          |VLAN 35: Biblioteca      |1024              |PC4, PC8, PC12                                                                  |
-|Fa 0/11-15         |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, Host_estudiante, Smartphone_estudiante, Table_estudiante        |
-|Fa 0/16-20         |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
-|Fa 0/21-24         |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
+|Puertos             |Asignación               |Número de usuarios|Nodos Terminales                                                                |
+|--------------------|-------------------------|------------------|--------------------------------------------------------------------------------|
+|Fa 0/2-6, Gig 0/1-2 |VLAN 99: Nativa          |254               |NA                                                                              |
+|Fa 0/7-10           |VLAN 35: Biblioteca      |1024              |PC4, PC8, PC12                                                                  |
+|Fa 0/11-15          |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, Host_estudiante, Smartphone_estudiante, Table_estudiante        |
+|Fa 0/16-20          |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
+|Fa 0/21-24          |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
 
 ## Subneteo de redes
 
@@ -41,20 +41,20 @@ Subnet 254 hosts:  11111111.11111111.11111111.00000000 (255.255.255.0)
 
 3. Calcular Incremento  
 1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)  
-254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+ 254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
 
 4. Hosts aprovechables  
-subnet para 1024 hosts: $2^11- 2 = 2046$  
-subent para 254 hosts:  $2^8 -2 = 254$
+subnet para 1024 hosts: $2^{11} - 2 = 2046$  
+subnet para 254 hosts:  $2^8 - 2 = 254$
 
 5. Calcular rango de red
-|Red                      |Subnet       |Rango hosts                |  Broadcast  |Hosts disponibles|
+|Red                      |Subnet       |Rango Bloque               |  Broadcast  |Hosts disponibles|
 |-------------------------|-------------|---------------------------|-------------|-----------------|
-|VLAN 35: Biblioteca      |255.255.248.0|129.14.0.1 - 129.14.7.254  |129.14.7.255 |2046             |
-|VLAN 20: Estudiantes     |255.255.248.0|129.14.8.1 - 129.14.15.254 |129.14.15.255|2046             |
+|VLAN 35: Biblioteca      |255.255.248.0|129.14.0.0 - 129.14.7.255  |129.14.7.255 |2046             |
+|VLAN 20: Estudiantes     |255.255.248.0|129.14.8.0 - 129.14.15.255 |129.14.15.255|2046             |
 |VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046             |
-|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.1 - 129.14.24.254|129.14.24.255|254              |
-|VLAN 99: Nativa          |255.255.255.0|129.14.25.1 - 129.14.25.254|129.14.25.255|254              |
+|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254              |
+|VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254              |
 
 ## Tablas de direccionamineto lógico
 
