@@ -28,6 +28,7 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 |Fa 0/21-24          |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
 
 ## Subneteo de redes
+### Red Campus
 
 La Red del campus se encuentra dentro del bloque de red con la dirreción IP 129.14.0.0./16. Esa notación indica que la mascara de subred es 255.255.0.0 para un total de 65.534 direcciones de hosts disponibles. Para optimisar el uso del bloque de red se utilizó el método de subneteo VLSM para las VLANs del campus. Dado que se tienen solo dos tamaños de red requeridos (1024 y 254 hosts), se muestra a continuación el paso a paso para subnetear el bloque de red.
 
@@ -37,25 +38,67 @@ $254_{10} = 11111110_{2}$ (8 bits)
 
 2. Reservar 0's en la mascara de subred  
 Subnet 1024 hosts: 11111111.11111111.11111000.00000000 (255.255.248.0)  
-Subnet 254 hosts:  11111111.11111111.11111111.00000000 (255.255.255.0)
+ Subnet 254 hosts: 11111111.11111111.11111111.00000000 (255.255.255.0)
 
 3. Calcular Incremento  
 1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)  
  254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
 
-4. Hosts aprovechables  
-subnet para 1024 hosts: $2^{11} - 2 = 2046$  
-subnet para 254 hosts:  $2^8 - 2 = 254$
+4. Capacidad de usuarios  
+Subnet para 1024 hosts: $2^{11} - 2 = 2046$  
+ Subnet para 254 hosts: $2^{8} - 2 = 254$
 
 5. Calcular rango de red  
 
-|Red                      |Subnet       |Rango Bloque               |  Broadcast  |Direcciones disponibles|
-|-------------------------|-------------|---------------------------|-------------|-----------------------|
-|VLAN 20: Estudiantes     |255.255.248.0|129.14.0.0 - 129.14.7.255  |129.14.7.255 |2046                   |
-|VLAN 35: Biblioteca      |255.255.248.0|129.14.8.0 - 129.14.15.255 |129.14.15.255|2046                   |
-|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046                   |
-|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                    |
-|VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                    |
+|Red                      |Subnet       |Rango Bloque               |  Broadcast  |Usuarios disponibles|
+|-------------------------|-------------|---------------------------|-------------|--------------------|
+|VLAN 20: Estudiantes     |255.255.248.0|129.14.0.0 - 129.14.7.255  |129.14.7.255 |2046                |
+|VLAN 35: Biblioteca      |255.255.248.0|129.14.8.0 - 129.14.15.255 |129.14.15.255|2046                |
+|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046                |
+|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                 |
+|VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                 |
+
+### Red WAN
+La conexión seríal entre el router de la universidad y el ISP pertenece al bloque de red 11.131.5.0/24. Esto indica que es una red con capacidad para 254 usuarios, sin embargo, como es una conexxión punto a punto solo es necesario 2 usuarios. Por ende, se realizará subneteo de este red para fijar el máximo de 2 usuarios en la red de esta conexión.
+
+1. Convertir el número de hosts deseados de decimal a binario  
+$2_{10}$ = $10_{2}$ (2 bits)
+
+2. Reservar 0's en la mascara de subred  
+Subnet mask: 11111111.11111111.11111111.11111100 (255.255.255.252)
+
+3. Calcular Incremento  
+Subnet mask: 11111111.11111111.11111111.11111100 (4 en el cuarto octeto)  
+
+4. Capacidad de usuarios  
+Hosts: $2^{2} - 2 = 2$
+
+5. Calcular rango de red  
+
+|Red                      |Subnet         |Rango Bloque               |  Broadcast  |Usuarios disponibles|
+|-------------------------|---------------|---------------------------|-------------|--------------------|
+|WAN Serial               |255.255.255.252|11.131.5.0 - 11.131.5.3    |11.131.5.3   |2                   |
+
+### Red LAN servidores
+La red de servidores debe pertenecer al bloque de red 209.174.54.0/24. Esto indica que pueden haber máximo 254 hosts en esta red. Debido a que se requieren únicamente 30 usuarios para la LAN de servidores, se utilizó la técnica VLSM para utilizar solo lo necesario del bloque de red.
+
+1. Convertir el número de hosts deseados de decimal a binario  
+$30_{10}$ = $11110_{2}$ (5 bits)
+
+2. Reservar 0's en la mascara de subred  
+Subnet mask: 11111111.11111111.11111111.11100000 (255.255.255.224)
+
+3. Calcular Incremento  
+Subnet mask: 11111111.11111111.11111111.11100000 (32 en el cuarto octeto)  
+
+4. Capacidad de usuarios  
+Hosts: $2^{5} - 2 = 30$
+
+5. Calcular rango de red  
+
+|Red                      |Subnet         |Rango Bloque                |  Broadcast  |Usuarios disponibles|
+|-------------------------|---------------|----------------------------|-------------|--------------------|
+|LAN servidores           |255.255.255.224|209.174.54.0 - 209.174.54.31|209.174.54.31|30                  |
 
 ## Tablas de direccionamineto lógico
 
