@@ -100,7 +100,7 @@ Hosts: $2^{5} - 2 = 30$
 |-------------------------|---------------|----------------------------|-------------|--------------------|
 |LAN servidores           |255.255.255.224|209.174.54.0 - 209.174.54.31|209.174.54.31|30                  |
 
-## Tablas de direccionamineto lógico
+## Tablas de direccionamiento lógico
 
 Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
@@ -112,17 +112,24 @@ Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema 
 |Host_estudiante       |Wireless NIC|DHCP        |DHCP           |DHCP        |
 |Tablet_estudiante     |Wireless NIC|DHCP        |DHCP           |DHCP        |
 |Smarthphone_estudiante|Wireless NIC|DHCP        |DHCP           |DHCP        |
-|Servidor_DNS          |NIC         |209.174.54.2|255.255.255.0  |209.174.54.1|
-|Servidor_Web          |NIC         |209.174.54.3|255.255.255.0  |209.174.54.1|
+|Servidor_DNS          |NIC         |209.174.54.2|255.255.255.224|209.174.54.1|
+|Servidor_Web          |NIC         |209.174.54.3|255.255.255.224|209.174.54.1|
 
-Para los dispositivos intermedios y de red se muestra la siguiente tabla de direccionamiento
+Para los switches de las diferentes redes se muestra la siguiente tabla de direccionamiento
 
 |Dispositivo|Interfaz|Dirección IP|Subnet Mask    |Default Gateway|
 |-----------|--------|------------|---------------|---------------|
-|SW1        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW2        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW3        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW4        | VLAN 99|192.168.1.1 |255.255.255.255|192.168.1.1|
-|SW_Servers | VLAN 1 |192.168.1.1 |255.255.255.255|192.168.1.1|
-|R1_Campus  | VLAN 99|192.168.1.1 |255.255.255.255|NA         |
-|ISP        | VLAN 1 |192.168.1.1 |255.255.255.255|NA         |
+|SW1        | VLAN 99|129.14.25.2 |255.255.255.0  |129.14.25.1 |
+|SW2        | VLAN 99|129.14.25.3 |255.255.255.0  |129.14.25.1 |
+|SW3        | VLAN 99|129.14.25.4 |255.255.255.0  |129.14.25.1 |
+|SW4        | VLAN 99|129.14.25.5 |255.255.255.0  |129.14.25.1 |
+|SW_Servers | VLAN 1 |NA          |NA             |209.174.54.1|
+  
+Para los routers de las diferentes redes se muestra la siguiente tabla de direccionamiento  
+
+|Dispositivo|Interfaz|Dirección IP|Subnet Mask    |
+|-----------|--------|------------|---------------|
+|R1_Campus  | Fa 0/0 |129.14.25.1 |255.255.255.0  |
+|R1_Campus  | Fa 0/0 |11.131.5.1  |255.255.255.252|
+|ISP        | Fa 0/0 |11.131.5.2  |255.255.255.252|
+|ISP        | Fa 0/0 |209.174.54.0|255.255.255.224|
