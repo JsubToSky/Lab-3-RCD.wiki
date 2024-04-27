@@ -1,4 +1,4 @@
-# Topología
+## Topología
 
 La topología a utilizar se muestra en la Figura [1], ajustada de la versión [original](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7),  y sus requisitos son los siguientes:
 
@@ -27,7 +27,7 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 |Fa 0/16-20         |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
 |Fa 0/21-24         |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
 
-# Subneteo de redes
+## Subneteo de redes
 
 La Red del campus se encuentra dentro del bloque de red con la dirreción IP 129.14.0.0./16. Esa notación indica que la mascara de subred es 255.255.0.0 para un total de 65.534 direcciones de hosts disponibles. Para optimisar el uso del bloque de red se utilizó el método de subneteo VLSM para las VLANs del campus. Dado que se tienen solo dos tamaños de red requeridos (1024 y 254 hosts), se muestra a continuación el paso a paso para subnetear el bloque de red.
 1. Convertir el número de hosts deseados de decimal a binario
@@ -40,7 +40,8 @@ Subnet 254 hosts:  11111111.11111111.11111111.00000000 (255.255.255.0)
 1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)
 254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
 4. Hosts aprovechables
-subnet para 1024 hosts: 
+subnet para 1024 hosts: $F~1~A 
+subent para 254 hosts:
 5. Calcular rango de red
 |Red                      |Subnet       |Rango hosts                |  Broadcast  |Hosts disponibles|
 |-------------------------|-------------|---------------------------|-------------|-----------------|
@@ -50,7 +51,7 @@ subnet para 1024 hosts:
 |VLAN 55: Servicio técnico|255.255.255.0|129.14.24.1 - 129.14.24.254|129.14.24.255|254              |
 |VLAN 99: Nativa          |255.255.255.0|129.14.25.1 - 129.14.25.254|129.14.25.255|254              |
 
-# Direccionamineto lógico
+## Tablas de direccionamineto lógico
 
 Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema  de  direccionamiento  IPv4  teniendo  en  cuenta  los  espacios  de direccionamiento presentados a continuación:
 
