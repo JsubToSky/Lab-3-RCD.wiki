@@ -1,4 +1,4 @@
-## Topología
+## Topología y requerimientos
 
 La topología a utilizar se muestra en la Figura [1], ajustada de la versión [original](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ca5c365f-0ab7-429e-89a9-b8bdd85d4bf7),  y sus requisitos son los siguientes:
 
@@ -27,7 +27,8 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 |Fa 0/16-20          |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
 |Fa 0/21-24          |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
 
-## Subneteo de redes
+## __Subneteo de redes__
+
 ### Red Campus
 
 La Red del campus se encuentra dentro del bloque de red con la dirreción IP 129.14.0.0./16. Esa notación indica que la mascara de subred es 255.255.0.0 para un total de 65.534 direcciones de hosts disponibles. Para optimisar el uso del bloque de red se utilizó el método de subneteo VLSM para las VLANs del campus. Dado que se tienen solo dos tamaños de red requeridos (1024 y 254 hosts), se muestra a continuación el paso a paso para subnetear el bloque de red.
@@ -58,7 +59,9 @@ Subnet para 1024 hosts: $2^{11} - 2 = 2046$
 |VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                 |
 |VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                 |
 
+
 ### Red WAN
+
 La conexión seríal entre el router de la universidad y el ISP pertenece al bloque de red 11.131.5.0/24. Esto indica que es una red con capacidad para 254 usuarios, sin embargo, como es una conexxión punto a punto solo es necesario 2 usuarios. Por ende, se realizará subneteo de este red para fijar el máximo de 2 usuarios en la red de esta conexión.
 
 1. Convertir el número de hosts deseados de decimal a binario  
@@ -79,7 +82,9 @@ Hosts: $2^{2} - 2 = 2$
 |-------------------------|---------------|---------------------------|-------------|--------------------|
 |WAN Serial               |255.255.255.252|11.131.5.0 - 11.131.5.3    |11.131.5.3   |2                   |
 
+
 ### Red LAN servidores
+
 La red de servidores debe pertenecer al bloque de red 209.174.54.0/24. Esto indica que pueden haber máximo 254 hosts en esta red. Debido a que se requieren únicamente 30 usuarios para la LAN de servidores, se utilizó la técnica VLSM para utilizar solo lo necesario del bloque de red.
 
 1. Convertir el número de hosts deseados de decimal a binario  
@@ -99,6 +104,7 @@ Hosts: $2^{5} - 2 = 30$
 |Red                      |Subnet         |Rango Bloque                |  Broadcast  |Usuarios disponibles|
 |-------------------------|---------------|----------------------------|-------------|--------------------|
 |LAN servidores           |255.255.255.224|209.174.54.0 - 209.174.54.31|209.174.54.31|30                  |
+
 
 ## Tablas de direccionamiento lógico
 
