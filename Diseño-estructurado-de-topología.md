@@ -26,6 +26,7 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 |Fa 0/11-15          |VLAN 20: Estudiantes     |1024              |PC3, PC7, PC11, Host_estudiante, Smartphone_estudiante, Table_estudiante        |
 |Fa 0/16-20          |VLAN 40: Profesores      |1024              |PC2, PC6, PC10, Host_profesor                                                   |
 |Fa 0/21-24          |VLAN 55: Servicio técnico|254               |PC1, PC5, PC9, Host_tecnico, Servidor_DHCP                                      |
+  
 
 ## __Subneteo de redes__
 
