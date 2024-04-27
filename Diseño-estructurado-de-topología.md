@@ -29,22 +29,26 @@ La asignación de las VLANs en la red del campus se debe realizar como se muestr
 
 # Subneteo de redes
 
-La Red del campus se encuentra dentro del bloque de red con la dirreción IP 129.14.0.0./16. Esa notación indica que la mascara de subred es 255.255.0.0 para un total de 65.534 direcciones de hosts disponibles. Para optimisar el uso del bloque de red se utilizó el método de subneteo VLSM para las VLANs del campus.
-(1024)dec = 10000000000 (11 bits)  
-(254)dec = 11111110 (8 bits)  
-Red campus binario: 10000001.00001110.00000000.00000000 de 255.255  
-Subnet para 2048 hosts: 11111111.11111111.11111000.00000000  
-Subnet para 254 hosts: 11111111.11111111.11111111.00000000
-
-
-255.255.248.0
-|Red                      |Subnet       |Rango hosts                |  Broadcast  |
-|-------------------------|-------------|---------------------------|-------------|
-|VLAN 35: Biblioteca      |255.255.248.0|129.14.0.1 - 129.14.7.254  |129.14.7.255 |
-|VLAN 20: Estudiantes     |255.255.248.0|129.14.8.1 - 129.14.15.254 |129.14.15.255|
-|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|
-|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.1 - 129.14.24.254|129.14.24.255|
-|VLAN 99: Nativa          |255.255.255.0|129.14.25.1 - 129.14.25.254|129.14.25.255|
+La Red del campus se encuentra dentro del bloque de red con la dirreción IP 129.14.0.0./16. Esa notación indica que la mascara de subred es 255.255.0.0 para un total de 65.534 direcciones de hosts disponibles. Para optimisar el uso del bloque de red se utilizó el método de subneteo VLSM para las VLANs del campus. Dado que se tienen solo dos tamaños de red requeridos (1024 y 254 hosts), se muestra a continuación el paso a paso para subnetear el bloque de red.
+1. Convertir el número de hosts deseados de decimal a binario
+1024 = 10000000000 (11 bits)
+254 = 11111110 (8 bits)
+2. Reservar 0's en la mascara de subred
+Subnet 1024 hosts: 11111111.11111111.11111000.00000000 (255.255.248.0) 
+Subnet 254 hosts:  11111111.11111111.11111111.00000000 (255.255.255.0)
+3. Calcular Incremento
+1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)
+254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+4. Hosts aprovechables
+subnet para 1024 hosts: 
+5. Calcular rango de red
+|Red                      |Subnet       |Rango hosts                |  Broadcast  |Hosts disponibles|
+|-------------------------|-------------|---------------------------|-------------|-----------------|
+|VLAN 35: Biblioteca      |255.255.248.0|129.14.0.1 - 129.14.7.254  |129.14.7.255 |2046             |
+|VLAN 20: Estudiantes     |255.255.248.0|129.14.8.1 - 129.14.15.254 |129.14.15.255|2046             |
+|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046             |
+|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.1 - 129.14.24.254|129.14.24.255|254              |
+|VLAN 99: Nativa          |255.255.255.0|129.14.25.1 - 129.14.25.254|129.14.25.255|254              |
 
 # Direccionamineto lógico
 
