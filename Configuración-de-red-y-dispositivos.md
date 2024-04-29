@@ -195,8 +195,12 @@ no shutdown
 exit
 interface serial 0/0/0
 ip address 11.131.5.2 255.255.255.252
-no shutdown
 exit
+router rip
+version 2
+network 11.131.5.0
+network 209.174.54.0
+end
 write memory
 !
 ```
