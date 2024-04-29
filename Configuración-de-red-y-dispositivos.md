@@ -33,20 +33,11 @@ login local
 exit
 ip ssh version 2
 spanning-tree mode rapid-pvst
-spanning-tree vlan 1-99 root secondary
-vlan 20
-name Estudiantes
-vlan 35
-name Biblioteca
-vlan 40
-name Profesores
-vlan 55
-name Servico tecnico
-vlan 99
-name Nativa
-exit
-spanning-tree mode rapid-pvst
 spanning-tree vlan 1-99 root primary
+interface range fastEthernet 0/7-24
+spanning-tree portfast
+spanning-tree bpduguard enable
+exit
 vlan 20
 name Estudiantes
 vlan 35
@@ -98,7 +89,7 @@ interface range fastEthernet 0/21-24
 switchport mode access
 switchport access vlan 55
 end
-copy running-config startup-config
+write memory
 ```
 
 ## Routers
