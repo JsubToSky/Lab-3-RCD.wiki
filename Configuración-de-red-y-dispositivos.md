@@ -64,7 +64,7 @@ exit
 interface fastEthernet 0/0
 no shutdown
 exit
-
+wr
 ```
 
 ## Servidores
