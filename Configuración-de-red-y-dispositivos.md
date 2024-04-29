@@ -59,11 +59,11 @@ exit
 ip default-gateway 129.14.25.1
 interface range fastEthernet 0/2-6
 switchport mode trunk
-switchport trunk native vlan 99
+switchport trunk native vlan 99 native
 exit
 interface range gigabitEthernet 0/1-2
 switchport mode trunk
-switchport trunk native vlan 99
+switchport trunk native vlan 99 native
 exit
 interface range fastEthernet 0/7-10
 switchport mode access
@@ -138,7 +138,7 @@ ip address 129.14.24.1 255.255.255.0
 ip helper-address 129.14.25.6
 exit
 interface fastEthernet 0/0.99
-encapsulation dot1Q 99
+encapsulation dot1Q 99 native
 ip address 129.14.25.1 255.255.255.0
 ip helper-address 129.14.25.6
 exit
