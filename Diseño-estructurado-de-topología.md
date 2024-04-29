@@ -122,6 +122,7 @@ Para  las  redes  LAN y  enlaces  WAN  se formuló  y  desarrolló  un  esquema 
 |Servidor_DNS          |NIC         |209.174.54.2|255.255.255.224|209.174.54.1|
 |Servidor_Web          |NIC         |209.174.54.3|255.255.255.224|209.174.54.1|
 |Servidor_DHCP         |NIC         |129.14.25.6 |255.255.255.0  |129.14.25.1 |
+|WLC1                  |NIC         |129.14.25.7 |255.255.255.0  |129.14.25.1 |
 
 Para los switches de las diferentes redes se muestra la siguiente tabla de direccionamiento
 
