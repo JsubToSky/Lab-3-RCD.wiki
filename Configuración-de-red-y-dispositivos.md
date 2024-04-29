@@ -33,7 +33,7 @@ login local
 exit
 ip ssh version 2
 spanning-tree mode rapid-pvst
-spanning-tree vlan 1-99 root primary
+spanning-tree vlan 1-99 root secondary
 vlan 20
 name Estudiantes
 vlan 35
@@ -43,7 +43,40 @@ name Profesores
 vlan 55
 name Servico tecnico
 vlan 99
-Nativa
+name Nativa
+exit
+spanning-tree mode rapid-pvst
+spanning-tree vlan 1-99 root primary
+interface range fastEthernet 0/1-24
+spanning-tree portfast 
+spanning-tree bpduguard enable
+exit
+interface range gigabitEthernet 0/1-2
+spanning-tree portfast 
+spanning-tree bpduguard enable
+exit
+vlan 20
+name Estudiantes
+vlan 35
+name Biblioteca
+vlan 40
+name Profesores
+vlan 55
+name Servico tecnico
+vlan 99
+name Nativa
+exit
+interface vlan 20
+no shutdown
+exit
+interface vlan 35
+no shutdown
+exit
+interface vlan 40
+no shutdown
+exit
+interface vlan 55
+no shutdown
 exit
 interface vlan 99
 ip address 129.14.25.4 255.255.255.0
