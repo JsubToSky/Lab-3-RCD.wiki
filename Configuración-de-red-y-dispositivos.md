@@ -101,7 +101,7 @@ Para configurar los otros switches se utilizaron los siguientes comandos que var
 
 ## Routers
 
-Para configurar el router de la red de campus se utilizaron los siguientes comandos:
+Para configurar el router de la red de campus se utilizaron los siguientes comandos:  
 ```
 enable
 configure terminal
@@ -162,6 +162,7 @@ write memory
 ## Servidores
 ### Servidor DHCP
 Para configurar el servidor DHCP solo es necesario agregar un pool de direcciones para cada VLAN que se utilizará en la red según el diseño de la misma. A continuación se muestra como se agregó la informació en cada una de las VLANs:  
+  
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/276c2783-824f-4a91-a473-1932f6b5b10f)
 
 ## Controlador
