@@ -156,6 +156,7 @@ no shutdown
 exit
 interface serial 0/1/0
 ip address 11.131.5.1 255.255.255.252
+no shutdown
 exit
 write memory
 !
@@ -189,6 +190,7 @@ no shutdown
 exit
 interface serial 0/0/0
 ip address 11.131.5.2 255.255.255.252
+no shutdown
 exit
 write memory
 !
