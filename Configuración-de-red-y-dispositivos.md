@@ -216,5 +216,9 @@ Para configurar el servidor DNS solo es necesario vincular la dirección ip del 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/204438ed-4ac8-43ed-9d83-21c425b23d32)
 
 ## Controlador
+Para configurar el controlador WLC1 es necesario indicarle las direcciones lógicas como se muestra abajo  
+
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ac87e29b-61b4-4ce0-bf0c-71381547f9fe)
+
 
 ## Acces Point
