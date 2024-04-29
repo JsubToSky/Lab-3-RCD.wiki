@@ -149,6 +149,7 @@ interface serial 0/1/0
 ip address 11.131.5.1 255.255.255.252
 exit
 write memory
+
 ```
 
 ## Servidores
