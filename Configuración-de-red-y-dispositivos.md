@@ -10,6 +10,33 @@ Todos los PCs de la red del campus deben estar configurados para que adquieran s
 ## Wireless Hosts
 
 ## Switches
+```
+enable
+configure terminal
+hostname SW1
+enable secret cisco
+line console 0
+password cisco
+login
+logging synchronous
+exit
+no ip domain-lookup
+banner motd # Bienvenido al SW1 ... la clave es la misma de clase !!! #
+username Admin password cisco
+ip domain-name sw1.com
+crypto key generate rsa
+1024
+line vty 0 15
+transport input all
+password cisco
+login local
+exit
+interface vlan 99
+ip address 172.19.99.2 255.255.255.0
+exit
+ip default-gateway 172.19.99.1
+copy running-config startup-config
+```
 
 ## Routers
 
