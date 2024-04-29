@@ -47,14 +47,6 @@ name Nativa
 exit
 spanning-tree mode rapid-pvst
 spanning-tree vlan 1-99 root primary
-interface range fastEthernet 0/1-24
-spanning-tree portfast 
-spanning-tree bpduguard enable
-exit
-interface range gigabitEthernet 0/1-2
-spanning-tree portfast 
-spanning-tree bpduguard enable
-exit
 vlan 20
 name Estudiantes
 vlan 35
