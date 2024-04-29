@@ -64,10 +64,16 @@ exit
 interface fastEthernet 0/0
 no shutdown
 exit
-wr
+interface serial 0/1/0
+ip address 11.131.5.1 255.255.255.252
+exit
+write memory
 ```
 
 ## Servidores
+### Servidor DHCP
+Para configurar el servidor DHCP solo es necesario agregar un pool de direcciones para cada VLAN que se utilizará en la red según el diseño de la misma. A continuación se muestra como se agregó la informació en cada una de las VLANs:  
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/276c2783-824f-4a91-a473-1932f6b5b10f)
 
 ## Controlador
 
