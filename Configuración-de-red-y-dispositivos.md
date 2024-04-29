@@ -1,14 +1,5 @@
 Para el correcto funcionamiento de la red, los dispositivos deben estar configurados de tal manera que cumplan su función o rol dentro de la red. A continuación se muestra como se configuró todos los dispositivos que pertenecen a la red.
 
-## PCs
-
-Todos los PCs de la red del campus deben estar configurados para que adquieran sus datos de dirección Ip, mascara de subred, servidor DNS y default gateway mediante el protocolo DHCP del servidor local DHCP del campus. Como se observa en la imagen de abajo, solo se requiere acceder en cada PC a `Desktop > IP Configuration` y seleccionar el botón de DHCP para que como se muestra a manera de ejemplo, el computador solicite la información de manera automática y complete los espacios que se encuentran con las direcciones ya mencionadas.  
-
-![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/0ff9d44f-581a-4654-9c43-ed6b35ed46c6)
-
-
-## Wireless Hosts
-
 ## Switches
 Para configurar los switches se debe ajustar la configuración básica del switch, además de comunicación segura y protocolos de manejo de Spanning tree y comunicación inter-VLANs. Para configurar los switches se puede copiar y pegar el siguiente código directamente en el terminal CLI del switch (en este caso el switch 3) cuando este se enucentre en modo EXEC `Router>`  
 ```
@@ -221,4 +212,14 @@ Para configurar el controlador WLC1 es necesario indicarle las direcciones lógi
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ac87e29b-61b4-4ce0-bf0c-71381547f9fe)
 
 
-## Acces Point
+## Access Point
+
+## Wireless Hosts
+
+## PCs
+
+Todos los PCs de la red del campus deben estar configurados para que adquieran sus datos de dirección Ip, mascara de subred, servidor DNS y default gateway mediante el protocolo DHCP del servidor local DHCP del campus. Como se observa en la imagen de abajo, solo se requiere acceder en cada PC a `Desktop > IP Configuration` y seleccionar el botón de DHCP para que como se muestra a manera de ejemplo, el computador solicite la información de manera automática y complete los espacios que se encuentran con las direcciones ya mencionadas.  
+
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/0ff9d44f-581a-4654-9c43-ed6b35ed46c6)
+
+
