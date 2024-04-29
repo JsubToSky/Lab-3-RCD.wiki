@@ -10,7 +10,7 @@ Todos los PCs de la red del campus deben estar configurados para que adquieran s
 ## Wireless Hosts
 
 ## Switches
-
+Para configurar los switches se debe ajustar la configuración básica del switch, además de comunicación segura y protocolos de manejo de Spanning tree y comunicación inter-VLANs. Para configurar los switches se puede copiar y pegar el siguiente código directamente en el terminal CLI del switch (en este caso el switch 3) cuando este se enucentre en modo EXEC `Router>`  
 ```
 enable
 configure terminal
@@ -93,10 +93,10 @@ end
 write memory
 !
 ```
-Para configurar los otros switches se utilizaron los siguientes comandos que varian en pequeños detalles como el nombre del dispositivo, su dirección IP y la configuración de spanning tree.
-[SW1.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149479/SW1.txt)
-[SW2.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149480/SW2.txt)
-[SW4.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149481/SW4.txt)
+Para configurar los otros switches se utilizaron los siguientes comandos que varian en pequeños detalles como el nombre del dispositivo, su dirección IP y la configuración de spanning tree. También se puede copiar y pegar los comandos dierctamente en la CLI de cada uno en modo EXEC. 
+* [SW1.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149479/SW1.txt)
+* [SW2.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149480/SW2.txt)
+* [SW4.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149481/SW4.txt)
 
 
 ## Routers
