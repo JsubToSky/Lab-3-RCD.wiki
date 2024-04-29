@@ -35,6 +35,7 @@ transport input all
 password cisco
 login local
 exit
+ip ssh version 2
 interface fastEthernet 0/0.20
 encapsulation dot1Q 20
 ip address 129.14.0.1 255.255.248.0
