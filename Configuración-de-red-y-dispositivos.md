@@ -19,13 +19,50 @@ enable
 configure terminal
 hostname R1_Campus
 enable secret cisco
-password cisco
 line console 0
 password cisco
 login
 logging synchronous
 exit
 banner motd # Bienvenido al R1_Campus !!! #
+no ip domain-lookup
+username Admin password cisco
+ip domain-name r1campus.com
+crypto key generate rsa
+1024
+line vty 0 15
+transport input all
+password cisco
+login local
+exit
+interface fastEthernet 0/0.20
+encapsulation dot1Q 20
+ip address 129.14.0.1 255.255.248.0
+ip helper-address 129.14.25.6
+exit
+interface fastEthernet 0/0.35
+encapsulation dot1Q 35
+ip address 129.14.8.1 255.255.248.0
+ip helper-address 129.14.25.6
+exit
+interface fastEthernet 0/0.40
+encapsulation dot1Q 40
+ip address 129.14.16.1 255.255.248.0
+ip helper-address 129.14.25.6
+exit
+interface fastEthernet 0/0.55
+encapsulation dot1Q 55
+ip address 129.14.24.1 255.255.255.0
+ip helper-address 129.14.25.6
+exit
+interface fastEthernet 0/0.99
+encapsulation dot1Q 99
+ip address 129.14.25.1 255.255.255.0
+ip helper-address 129.14.25.6
+exit
+interface fastEthernet 0/0
+no shutdown
+exit
 
 ```
 
