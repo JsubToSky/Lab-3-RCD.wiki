@@ -97,6 +97,8 @@ Para configurar los otros switches se utilizaron los siguientes comandos que var
 * [SW1.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149479/SW1.txt)
 * [SW2.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149480/SW2.txt)
 * [SW4.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149481/SW4.txt)
+* [SW_servers.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149668/SW_servers.txt)
+
 
 
 ## Routers
@@ -158,7 +160,39 @@ exit
 write memory
 !
 ```
-
+Para configurar el router del ISP se utilizó los siguientes comandos
+```
+enable
+configure terminal
+hostname ISP
+enable secret cisco
+line console 0
+password cisco
+login
+logging synchronous
+exit
+banner motd # Bienvenido al router ISP !!! #
+no ip domain-lookup
+username Admin password cisco
+ip domain-name isp.com
+crypto key generate rsa
+1024
+line vty 0 15
+transport input all
+password cisco
+login local
+exit
+ip ssh version 2
+interface fastEthernet 0/1
+ip address 209.174.54.1 255.255.255.224
+no shutdown
+exit
+interface serial 0/0/0
+ip address 11.131.5.2 255.255.255.252
+exit
+write memory
+!
+```
 ## Servidores
 ### Servidor DHCP
 Para configurar el servidor DHCP solo es necesario agregar un pool de direcciones para cada VLAN que se utilizará en la red según el diseño de la misma. A continuación se muestra como se agregó la información en cada una de las VLANs:  
