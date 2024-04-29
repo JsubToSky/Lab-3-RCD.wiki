@@ -13,6 +13,22 @@ Todos los PCs de la red del campus deben estar configurados para que adquieran s
 
 ## Routers
 
+Para configurar el router de la red de campus se utilizaron los siguientes comandos:
+```
+enable
+configure terminal
+hostname R1_Campus
+enable secret cisco
+password cisco
+line console 0
+password cisco
+login
+logging synchronous
+exit
+banner motd # Bienvenido al R1_Campus !!! #
+
+```
+
 ## Servidores
 
 ## Controlador
