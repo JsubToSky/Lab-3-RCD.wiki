@@ -10,6 +10,7 @@ Todos los PCs de la red del campus deben estar configurados para que adquieran s
 ## Wireless Hosts
 
 ## Switches
+
 ```
 enable
 configure terminal
@@ -90,7 +91,12 @@ switchport mode access
 switchport access vlan 55
 end
 write memory
+!
 ```
+Para configurar los otros switches se utilizaron los siguientes comandos que varian en pequeños detalles como el nombre del dispositivo, su dirección IP y la configuración de spanning tree.
+[SW1.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149447/SW1.txt)
+[SW2.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149451/SW2.txt)
+[SW4.txt](https://github.com/JsubToSky/Lab-3-RCD/files/15149453/SW4.txt)
 
 ## Routers
 
