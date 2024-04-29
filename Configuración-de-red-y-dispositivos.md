@@ -210,6 +210,11 @@ Para configurar el servidor DHCP solo es necesario agregar un pool de direccione
   
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/276c2783-824f-4a91-a473-1932f6b5b10f)
 
+### Servidor DNS
+Para configurar el servidor DNS solo es necesario vincular la dirección ip del servidor web con el dominio de la página web `www.dan.net` como se muestra en la siguiente imagen.  
+
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/204438ed-4ac8-43ed-9d83-21c425b23d32)
+
 ## Controlador
 
 ## Acces Point
