@@ -158,6 +158,11 @@ interface serial 0/1/0
 ip address 11.131.5.1 255.255.255.252
 no shutdown
 exit
+router rip
+version 2
+network 11.131.5.0
+network 129.14.25.0
+end
 write memory
 !
 ```
