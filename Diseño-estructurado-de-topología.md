@@ -142,4 +142,4 @@ Para los routers de las diferentes redes se muestra la siguiente tabla de direcc
 |R1_Campus  |Fa 0/0       |129.14.25.1 |255.255.255.0  |
 |R1_Campus  |Serial 0/1/0 |11.131.5.1  |255.255.255.252|
 |ISP        |Serial 0/0/0 |11.131.5.2  |255.255.255.252|
-|ISP        |Fa 0/1       |209.174.54.0|255.255.255.224|
+|ISP        |Fa 0/1       |209.174.54.1|255.255.255.224|
