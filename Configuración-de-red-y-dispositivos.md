@@ -199,7 +199,7 @@ write memory
 ### Servidor DHCP
 Para configurar el servidor DHCP solo es necesario agregar un pool de direcciones para cada VLAN que se utilizará en la red según el diseño de la misma. A continuación se muestra como se agregó la información en cada una de las VLANs:  
   
-![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/276c2783-824f-4a91-a473-1932f6b5b10f)
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/fd1394ca-3125-44b4-9e4b-4fc9dfa9d997)
 
 ### Servidor DNS
 Para configurar el servidor DNS solo es necesario vincular la dirección ip del servidor web con el dominio de la página web `www.dan.net` como se muestra en la siguiente imagen.  
