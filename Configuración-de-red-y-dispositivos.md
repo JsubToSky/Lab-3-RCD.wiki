@@ -211,15 +211,15 @@ Para configurar el controlador WLC1 es necesario indicarle las direcciones lógi
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ac87e29b-61b4-4ce0-bf0c-71381547f9fe)
 
-Una vez hecho lo anterior, desde el PC1 se ingresa la dirección ip del WLC1 desde el web browser, y allí aparecerá la GUI del controlador, allí simplemente se deben ingresar unas credenciales (Username: `Admin`, Clave: `123Cisco`) ingresas las direcciones IP requeridas y se crea la red de administración inalambrica. Una vez configurados los campos se aplican en el dispositivo, y se busca nuevamente en el browser la ip pero ahora utilizando el protocolo HTTPS, de lo cual aparecerá el login al dispositivo teniendo en cuenta las credenciales dadas la primera vez que se accedió la GUI.
+Una vez hecho lo anterior, desde el PC1 se ingresa la dirección ip del WLC1 desde el web browser, y allí aparecerá la GUI del controlador, allí simplemente se deben ingresar unas credenciales (Username: `Admin`, Clave: `123Cisco`) ingresas las direcciones IP requeridas y se crea la red de administración inalambrica [[1]](https://github.com/JsubToSky/Lab-3-RCD/wiki#referencias). Una vez configurados los campos se aplican en el dispositivo, y se busca nuevamente en el browser la ip pero ahora utilizando el protocolo HTTPS, de lo cual aparecerá el login al dispositivo teniendo en cuenta las credenciales dadas la primera vez que se accedió la GUI.
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/9c641b71-b558-42c6-8bef-f37ff5f1b089)
 
-Al acceder a las configuraciones lo primero que se debe hacer es crear las diferentes infaces que le permita interactuar al WLC1 con distintas VLANs, asi como se muestra a continuación:  
+Al acceder a las configuraciones lo primero que se debe hacer es crear las diferentes infaces que le permita interactuar al WLC1 con distintas VLANs [[1]](https://github.com/JsubToSky/Lab-3-RCD/wiki#referencias), asi como se muestra a continuación:  
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/14a02b95-1a60-4d10-a8e3-b4ca95ceac35)
 
-Una vez que las interfacez esten hechas, se debe crear una WLAN para cada VLAN que se vaya a crear. En en proceso, se debe asegurar que la WLAN quede activada, que tenga seguridad WPA2-Presonal con la clave que se desee para cada WLAN. En este caso, por simplicidad se tomó la clave `123Cisco` para todas las WLANS:  
+Una vez que las interfacez esten hechas, se debe crear una WLAN para cada VLAN que se vaya a crear [[1]](https://github.com/JsubToSky/Lab-3-RCD/wiki#referencias). En en proceso, se debe asegurar que la WLAN quede activada, que tenga seguridad WPA2-Presonal con la clave que se desee para cada WLAN. En este caso, por simplicidad se tomó la clave `123Cisco` para todas las WLANS:  
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/fe1a646b-54a4-45bc-8cce-124f87301439)
 
