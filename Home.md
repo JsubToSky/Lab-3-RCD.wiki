@@ -22,7 +22,7 @@ Se realizará la descripción paso a paso de la configuración de las redes LAN 
 En el siguiente [link](https://www.youtube.com/) se encuentra un video resumen del laboratorio 3.
 
 ### Referencias
-> [1] ref 1  
+> [1] Configure Cisco 3504 Wireless LAN Controller (WLC) with VLANs. [Video] https://www.youtube.com/watch?v=bN8Rh6-QjEY&t=1097s 
 [2] ref 2  
 [3] ref 3
 
