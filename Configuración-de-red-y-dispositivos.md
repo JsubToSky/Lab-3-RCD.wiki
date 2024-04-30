@@ -216,9 +216,10 @@ Una vez hecho lo anterior, desde el PC1 se ingresa la dirección ip del WLC1 des
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/9c641b71-b558-42c6-8bef-f37ff5f1b089)
 
 Al acceder a las configuraciones lo primero que se debe hacer es crear las diferentes infaces que le permita interactuar al WLC1 con distintas VLANs, asi como se muestra a continuación:  
+
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/14a02b95-1a60-4d10-a8e3-b4ca95ceac35)
 
-Una vez que las interfacez esten hechas, se debe crear una WLAN para cada VLAN que se vaya a crear. En en proceso, se debe asegurar que la WLAN quede activada, que tenga seguridad WPA2-Presonal con la clave que se desee para cada WLAN. En este caso, por simplicidad se tomó la clave `123Cisco` para todas las WLANS:
+Una vez que las interfacez esten hechas, se debe crear una WLAN para cada VLAN que se vaya a crear. En en proceso, se debe asegurar que la WLAN quede activada, que tenga seguridad WPA2-Presonal con la clave que se desee para cada WLAN. En este caso, por simplicidad se tomó la clave `123Cisco` para todas las WLANS:  
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/fe1a646b-54a4-45bc-8cce-124f87301439)
 
@@ -226,17 +227,20 @@ Finalmente se guardan las configuraciones y se puede cerrar el web browser.
 
 ## Light Access Point
 Para configurar este dispositiva basta solamente con indicarlo su dirección IPv4, Máscara de subred, default gatweay, servidor DNS y dirección del Controlador (WLC) desde la ventana de configuraciones del dispositivo:  
+
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/d1eaaeba-521b-49f6-a4ab-94f868f1ac38)
 
 ## Wireless Hosts
 
 Para aquellos dispositivos que se conecten mediante WIFI se tendrán que configurar de tal manera que cuenten con la NIC card valida para conexión WIFI, y que luego se utilice la clave para acceder a las distintas redes. En el caso de los celulares o tablets, simplemente se puede configurar todo desde la ventana de configuración de cada dispositivo como se muestra a continuación:  
+
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/8b9b925b-0e1a-4f80-b99e-6ea408b0d9f4)
 
-Para dispositivos como Laptops o PCs, es necesario primero agregar el módulo de NIC que permita conexión inalámbrica como es el modulo WPC300N. Una vez que se incluya el módulo, se debe ingresar  `Desktop > PC Wireless` y alli se selecciona la red y se pone la contraseña a lacual se desee conectar.
+Para dispositivos como Laptops o PCs, es necesario primero agregar el módulo de NIC que permita conexión inalámbrica como es el modulo WPC300N. Una vez que se incluya el módulo, se debe ingresar  `Desktop > PC Wireless` y alli se selecciona la red y se pone la contraseña a lacual se desee conectar.  
+
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/729fdb50-cb2b-4c27-8ad8-104336afb618)
 
-
+Una vez que la conexión se establezca, se debe verificar que el dispositivo se tenga el protocolo DHCP activado para que pueda recibir su dirección ip del servidor DHCP.
 
 ## PCs
 
