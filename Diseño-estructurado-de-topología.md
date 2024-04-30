@@ -137,9 +137,19 @@ Para los switches de las diferentes redes se muestra la siguiente tabla de direc
   
 Para los routers de las diferentes redes se muestra la siguiente tabla de direccionamiento  
 
-|Dispositivo|Interfaz     |Dirección IP|Subnet Mask    |
-|-----------|-------------|------------|---------------|
-|R1_Campus  |Fa 0/0       |129.14.25.1 |255.255.255.0  |
-|R1_Campus  |Serial 0/1/0 |11.131.5.1  |255.255.255.252|
-|ISP        |Serial 0/0/0 |11.131.5.2  |255.255.255.252|
-|ISP        |Fa 0/1       |209.174.54.1|255.255.255.224|
+|Dispositivo|Interfaz                 |Dirección IP |Subnet Mask    |
+|-----------|-------------------------|-------------|---------------|
+|R1_Campus  |Fa 0/0                   |129.14.25.1  |255.255.255.0  |
+|R1_Campus  |Serial 0/1/0             |11.131.5.1   |255.255.255.252|
+|ISP        |Serial 0/0/0             |11.131.5.2   |255.255.255.252|
+|ISP        |Fa 0/1                   |209.174.54.1 |255.255.255.224|
+
+Para cadared wireless se tendrán en cuenta las siguientes dirección al configurar el controlador  
+
+|Dispositivo|Interfaz                 |Dirección IP |Subnet Mask    |
+|-----------|-------------------------|-------------|---------------|
+|WLC1       |VLAN 20: Estudiantes     |129.14.0.2   |255.255.248.0  |
+|WLC1       |VLAN 35: Biblioteca      |129.14.8.2   |255.255.248.0  |
+|WLC1       |VLAN 40: Profesores      |129.14.16.2  |255.255.248.0  |
+|WLC1       |VLAN 55: Servicio técnico|129.14.24.2  |255.255.255.0  |
+|WLC1       |VLAN 99: Nativa          |129.14.25.7  |255.255.255.0  |
