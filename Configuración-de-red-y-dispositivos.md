@@ -199,7 +199,7 @@ write memory
 ### Servidor DHCP
 Para configurar el servidor DHCP solo es necesario agregar un pool de direcciones para cada VLAN que se utilizará en la red según el diseño de la misma. A continuación se muestra como se agregó la información en cada una de las VLANs:  
   
-![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/57efdf13-e75b-4cdb-a329-d6a33aae4a20)
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/e5986a7d-e9f2-455e-b114-e382aa3fdeff)
 
 ### Servidor DNS
 Para configurar el servidor DNS solo es necesario vincular la dirección ip del servidor web con el dominio de la página web `www.dan.net` como se muestra en la siguiente imagen.  
@@ -210,6 +210,11 @@ Para configurar el servidor DNS solo es necesario vincular la dirección ip del 
 Para configurar el controlador WLC1 es necesario indicarle las direcciones lógicas como se muestra abajo  
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/ac87e29b-61b4-4ce0-bf0c-71381547f9fe)
+
+Una vez hecho lo anterior, desde el PC1 se ingresa la dirección ip del WLC1 desde el web browser, y allí aparecerá la GUI del controlador, allí simplemente se deben ingresar unas credenciales (Username: `Admin`, Clave: `123Cisco`) ingresas las direcciones IP requeridas y se crea la red de administración inalambrica. Una vez configurados los campos se aplican en el dispositivo, y se busca nuevamente en el browser la ip pero ahora utilizando el protocolo HTTPS, de lo cual aparecerá el login al dispositivo teniendo en cuenta las credenciales dadas la primera vez que se accedió la GUI.
+
+![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/9c641b71-b558-42c6-8bef-f37ff5f1b089)
+
 
 
 ## Access Point
