@@ -1,5 +1,4 @@
 ### Problemáticas
-Describir las problematicas encontradas y la manera en como se abordaron dichas problemáticas
 Un problema que se tuvo durante en desarrollo fue configurar el WLC1, la solución fue aislarlo de la red en la primera etapa de configuración (al crear la cuenta e inicializarlo), pues se conecto únicamente a un PC con ip estática nativa. Una vez que se guardarán los cambios, se conectó a la red y se configuraron las Interfaces y WLANs haciendo uso del mismo computador auxiliar con conexión directa al WLC para aumentar la velocidad de carga de las páginas de configuración.
 
 ### Resultados
