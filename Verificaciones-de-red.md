@@ -1,4 +1,6 @@
-Acá debe ir el registro de que se verifico que sirve todo:  
+Como también, al verificar la conectividad de un PCs a otro y de un PC al Gateway. Justifique su análisis utilizando capturas con el simulador y los filtros de  paquetes de Cisco Packet Tracer.  
+
+Acá debe ir el registro de que se verifico que sirve todo:
 * pings entre misma VLAN, entre diferentes VLANs, en redes físicas diferentes [servidores-campus]
 * DHCP en wireless y ethernet
 * HTTP y HTTPS con la página `www.dan.net` en todos los dispositivos
