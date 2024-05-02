@@ -60,6 +60,7 @@ Subnet para 1024 hosts: $2^{11} - 2 = 2046$
 |VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                 |
 |VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                 |
 
+> Nota. las redes de para 1024 hosts requiren un bloque de 2046 direcciones para cumplir con los 1024 usuarios, esto tambien provee una mayor capacidad para extender la capacidad de estas redes con potencial de crecimiento a futuro.
 
 ### Red WAN
 
