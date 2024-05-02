@@ -5,7 +5,7 @@ Para configurar los switches se debe ajustar la configuración básica del switc
 ```
 enable
 configure terminal
-hostname SW1
+hostname SW3
 enable secret cisco
 line console 0
 password cisco
@@ -13,7 +13,7 @@ login
 logging synchronous
 exit
 no ip domain-lookup
-banner motd # Bienvenido al SW1 !!! #
+banner motd # Bienvenido al SW3 !!! #
 username Admin password cisco
 ip domain-name sw1.com
 crypto key generate rsa
@@ -25,17 +25,17 @@ login local
 exit
 ip ssh version 2
 spanning-tree mode rapid-pvst
-spanning-tree vlan 1-99 root secondary
+spanning-tree vlan 1-99 root primary
 interface range fastEthernet 0/7-24
 spanning-tree portfast
 spanning-tree bpduguard enable
 exit
 vlan 20
-name Guests
-vlan 50
-name Internal
+name Estudiantes
+vlan 35
+name Biblioteca
 vlan 40
-name Server
+name Profesores
 vlan 55
 name Servico tecnico
 vlan 99
