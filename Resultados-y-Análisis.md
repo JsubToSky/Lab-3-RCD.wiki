@@ -8,8 +8,6 @@ Las Vlans quedaron configuradas correctamente con sus distintos SSID y respectiv
 
 ### Conclusiones
 
-**Conclusión y Análisis del Proyecto de Laboratorio en Cisco Packet Tracer para un Modelo de Universidad**
-
 El diseño y la implementación de un laboratorio en Cisco Packet Tracer para simular un modelo de universidad ha sido una experiencia integral que ha permitido explorar diversas tecnologías de redes y servicios. A través de la configuración de protocolos como Rapid Spanning Tree Protocol (RSTP), Routing Information Protocol version 2 (RIPv2), Wireless LAN Controller (WLC), Access Points (AP), servidores DHCP, Web y DNS, se ha logrado recrear un entorno realista que refleja los desafíos y requisitos de conectividad que enfrenta una institución educativa moderna.
 
 Uno de los aspectos más destacados de este proyecto ha sido la implementación de RSTP para garantizar la redundancia y la convergencia rápida en la red. Al configurar el protocolo RSTP en los switches, se ha logrado optimizar la topología de la red, evitando bucles y mejorando la eficiencia del tráfico.
