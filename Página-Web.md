@@ -590,4 +590,9 @@ function goBack() {
 
 Bajo esta estructura podemos visualizar desde cualquier dispositivo conectado al access point la página web universitaria al buscar `dan.net` gracias a su previa configuración en el servidor DNS.
 
+![Screen Shot 2024-05-04 at 11 58 32 AM](https://github.com/JsubToSky/Lab-3-RCD/assets/110404509/9270adc8-a127-425b-8432-377e22905100)
+
+![Screen Shot 2024-05-04 at 12 24 09 PM](https://github.com/JsubToSky/Lab-3-RCD/assets/110404509/678c32db-230d-4193-8a80-d8d1ce99f819)
+
+
 
