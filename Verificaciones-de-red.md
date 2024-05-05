@@ -1,5 +1,9 @@
 Como también, al verificar la conectividad de un PCs a otro y de un PC al Gateway. Justifique su análisis utilizando capturas con el simulador y los filtros de  paquetes de Cisco Packet Tracer.  
 Para probar que la red funciona correctamente y que las configuarciones realizadas en todos los dispositivos fueron complentas y exitosas, usamos los siguientes métodos de verificación:
+* pings entre misma VLAN, entre diferentes VLANs, en redes físicas diferentes [servidores-campus] 
+* telnet y SSH [versión 2] en el campus
+* HTTP y HTTPS con la página `www.dan.net` en todos los dispositivos
+
 
 ## Conexiones entre dipositivos:
 
@@ -23,12 +27,25 @@ Y también verificamos el Secure Shell mediante el siguiente comando entre el Ho
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/a13d8088-a504-48b2-bca8-3434c0e9542e)
 
 
+## HTTP y HTTPS en los dispositivos:
+Estos protocolos se corroboran fácilmente al ingresar desde cada dispositivo al link ("http://" o "https://") "www.dan.net". De esta manera se comprobaría el protocolo, y así fue justamente como sucedió:
+
+**HTTPS**
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/5c2c9885-ead5-4df2-914c-2aada75a9393)
+
+**HTTP**
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/83b8c872-79dd-4f88-8bbe-0efe4e427f1e)
+
+
+
+## Comprobar el Spanning Tree Protocol
+
+El STP lo confirmamos por medio del siguiente comando en el CLI de 
 
 
 Acá debe ir el registro de que se verifico que sirve todo:
-* pings entre misma VLAN, entre diferentes VLANs, en redes físicas diferentes [servidores-campus]
+
+
 * DHCP en wireless y ethernet
-* HTTP y HTTPS con la página `www.dan.net` en todos los dispositivos
-* telnet y SSH [versión 2] en el campus
 * Spanning Tree
 * Rip v2 [R1_Campus e ISP]
