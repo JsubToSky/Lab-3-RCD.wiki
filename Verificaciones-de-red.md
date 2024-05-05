@@ -1,8 +1,5 @@
-Como también, al verificar la conectividad de un PCs a otro y de un PC al Gateway. Justifique su análisis utilizando capturas con el simulador y los filtros de  paquetes de Cisco Packet Tracer.  
 Para probar que la red funciona correctamente y que las configuarciones realizadas en todos los dispositivos fueron complentas y exitosas, usamos los siguientes métodos de verificación:
-* pings entre misma VLAN, entre diferentes VLANs, en redes físicas diferentes [servidores-campus] 
-* telnet y SSH [versión 2] en el campus
-* HTTP y HTTPS con la página `www.dan.net` en todos los dispositivos
+
 
 
 ## Conexiones entre dipositivos:
@@ -15,7 +12,7 @@ Hicimos la prueba de conexión entre dispositivos de la misma VLAN, entre el PC1
 También comprobamos la conexión entre dispositivos de distintas redes físicas. En este caso solo habían podían tener conexión con dos dispositivos, los dos servidores, así que las probamos, del PC1 a cada servidor y de un dispositivo wireless al Servidor_Web:
 
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/e019bd60-e9e5-4516-8a1d-5547915bd5b6)
-
+A demás, esto comprueba que el RIP quedó bien configurado, pues, de otra manera, no habría sido posible que este mensaje fuera enviado y recibido.
 
 
 ## Prueba de Telnet y SHH:
@@ -40,12 +37,26 @@ Estos protocolos se corroboran fácilmente al ingresar desde cada dispositivo al
 
 ## Comprobar el Spanning Tree Protocol
 
-El STP lo confirmamos por medio del siguiente comando en el CLI de 
+El STP lo confirmamos por medio del siguiente comando en el CLI de cada switch:
+
+`SWITCH 1`
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/d1113d81-282e-41d0-9632-2bbabd2909d6)
+
+`SWITCH 2`
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/79e2de00-fab9-4bbb-9131-0befd40cde3d)
+
+`SWITCH 3`
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/2397a97d-c2fb-4581-a648-636b24481f5b)
+
+`SWITCH 4`
+> ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/09301661-4725-4795-a50f-70b3a78ebeb9)
+
+Estas imágenes solo nos confirman que els STP se configuró correctamente, por ejemplo la cantidad de VLANs coincide y también coinciden los puertos que se bloquean en cada distinto switch.
+
 
 
 Acá debe ir el registro de que se verifico que sirve todo:
 
 
 * DHCP en wireless y ethernet
-* Spanning Tree
 * Rip v2 [R1_Campus e ISP]
