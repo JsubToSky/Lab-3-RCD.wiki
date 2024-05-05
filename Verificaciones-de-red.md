@@ -51,4 +51,4 @@ El STP lo confirmamos por medio del siguiente comando en el CLI de cada switch:
 `SWITCH 4`
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/09301661-4725-4795-a50f-70b3a78ebeb9)
 
-Estas imágenes solo nos confirman que els STP se configuró correctamente, por ejemplo la cantidad de VLANs coincide y también coinciden los puertos que se bloquean en cada distinto switch.
+Estas imágenes solo nos confirman que el STP se configuró correctamente porque, por ejemplo, la cantidad de VLANs y puertos bloqueados coinciden con los esperado cada switch.
