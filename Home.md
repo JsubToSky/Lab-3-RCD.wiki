@@ -26,7 +26,7 @@ En el siguiente [link](https://youtu.be/NN0k_4d_8eE) se encuentra un video resum
 
 Para registrar el trabajo en equipo se llevó registro de actividades en las siguientes actas.
 * [Acta de Reunión 1.pdf](https://github.com/JsubToSky/Lab-3-RCD/files/15215216/Acta.de.Reunion.pdf)
-* b
+* [Acta de Reunión 2.pdf](https://github.com/JsubToSky/Lab-3-RCD/files/15215251/Acta.de.Reunion.2.pdf)
 * c
 
 
