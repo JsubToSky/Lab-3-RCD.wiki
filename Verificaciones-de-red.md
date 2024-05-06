@@ -52,6 +52,7 @@ Por parte del simulador se puede ver que una vez que se resuelva la dirección I
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/81d1f478-64e6-4484-ae12-59621863d037)
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/8e22b683-b62c-4bd5-8c96-2b6151cf659b)
 
+En el simulador del archivo se podrá ver de mejor manera como funcionan las simulaciones de HTTP y HTTPS
 
 ## Comprobar el Spanning Tree Protocol
 
