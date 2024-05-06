@@ -245,6 +245,7 @@ Una vez que la conexión se establezca, se debe verificar que el dispositivo se 
 ## PCs
 
 Todos los PCs de la red del campus deben estar configurados para que adquieran sus datos de dirección Ip, mascara de subred, servidor DNS y default gateway mediante el protocolo DHCP del servidor local DHCP del campus. Como se observa en la imagen de abajo, solo se requiere acceder en cada PC a `Desktop > IP Configuration` y seleccionar el botón de DHCP para que como se muestra a manera de ejemplo, el computador solicite la información de manera automática y complete los espacios que se encuentran con las direcciones ya mencionadas.  
+> _Nota:_ es posible que cada vez que se cierre y se abra el archivo sea necesario volver a seleccionar la modalidad DHCP en todos los PCs  
 
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/0ff9d44f-581a-4654-9c43-ed6b35ed46c6)
 
