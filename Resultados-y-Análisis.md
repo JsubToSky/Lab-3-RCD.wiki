@@ -2,7 +2,7 @@
 Un problema que se tuvo durante en desarrollo fue configurar el WLC1, la solución fue aislarlo de la red en la primera etapa de configuración (al crear la cuenta e inicializarlo), pues se conecto únicamente a un PC con ip estática nativa. Una vez que se guardarán los cambios, se conectó a la red y se configuraron las Interfaces y WLANs haciendo uso del mismo computador auxiliar con conexión directa al WLC para aumentar la velocidad de carga de las páginas de configuración.
 
 ### Resultados
-Obtuvimos un flujo de direccionamiento desde los multiples switches hasta el defaultgateway que permitio conexiones por fuera de la red universitaria. Despues el ISP conecto con el DNS Server que tenia el direccionamiento a nuestro dominio de dan.net y asi pudimos extraer los servicios de http.
+Obtuvimos un flujo de direccionamiento desde los multiples switches hasta el default gateway que permitió conexiones por fuera de la red universitaria. Despues el ISP enrutó las solicitudes hacía el DNS Server que tenia la dirección lógica de nuestro dominio de dan.net y asi pudimos extraer los servicios de HTTPS y HTTPS.
 
 Las Vlans quedaron configuradas correctamente con sus distintos SSID y respectiva protección de datos y keys dependiendo sus privilegios y/o permisos. ej (red invitados)
 
