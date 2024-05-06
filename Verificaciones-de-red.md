@@ -43,6 +43,8 @@ El STP lo confirmamos por medio del siguiente comando en el CLI de cada switch:
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/d1113d81-282e-41d0-9632-2bbabd2909d6)
 
 `SWITCH 2`
+> _Nota:_ Este debe tener menos puertos activos porque sus enlaces redundantes fueron bloqueados considerando que no son la ruta óptima para segmento de usuarios conectados a cada switch.  
+
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/79e2de00-fab9-4bbb-9131-0befd40cde3d)
 
 `SWITCH 3`
