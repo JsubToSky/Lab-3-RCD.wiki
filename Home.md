@@ -22,5 +22,11 @@ Se realizará la descripción paso a paso de la configuración de las redes LAN 
 ### Video explicativo
 En el siguiente [link](https://youtu.be/NN0k_4d_8eE) se encuentra un video resumen del laboratorio 3.
 
+### Actas de reunión
+
+Para registrar el trabajo en equipo se llevó registro de actividades en las siguientes actas.
+[Acta de Reunión.pdf](https://github.com/JsubToSky/Lab-3-RCD/files/15215216/Acta.de.Reunion.pdf)
+
+
 ### Referencias
 > [1] Configure Cisco 3504 Wireless LAN Controller (WLC) with VLANs. [Video] https://www.youtube.com/watch?v=bN8Rh6-QjEY&t=1097s  
