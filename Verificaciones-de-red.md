@@ -44,11 +44,11 @@ Estos protocolos se corroboran fácilmente al ingresar desde cada dispositivo al
 > ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/98198487/83b8c872-79dd-4f88-8bbe-0efe4e427f1e)
 
 Por parte del simulador se puede ver que una vez que se resuelva la dirección IP con el servicio DNS, se hará la solicitud al servidor web y este empezará a enviar los segmentos de la página según el protocolo que se este usando, HTTP o HTTPS. Estos mensajes se podrán ver de la siguiente manera:
-
+* Para HTTP como solicitud y respuesta:  
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/b45bc199-d489-41ef-802e-3ed5740e167f)
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/5eab9750-0232-4cc5-a48f-639aae664974)
 
-Y para HTTPS:
+* Para HTTPS como solicitud y respuesta:  
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/81d1f478-64e6-4484-ae12-59621863d037)
 ![image](https://github.com/JsubToSky/Lab-3-RCD/assets/150860096/8e22b683-b62c-4bd5-8c96-2b6151cf659b)
 
